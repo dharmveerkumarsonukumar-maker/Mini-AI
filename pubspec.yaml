@@ -18,6 +18,8 @@ dependencies:
   flutter_overlay_window: ^0.4.5
   battery_plus: ^6.0.1
   shared_preferences: ^2.2.3
+    installed_apps: ^1.5.0
+
 
 flutter:
   uses-material-design: true
